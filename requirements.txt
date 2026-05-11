@@ -1,0 +1,8 @@
+# Dependências do Projeto — Simulação de Malwares (Educacional)
+# Instale com: pip install -r requirements.txt
+
+# Criptografia para o ransomware simulado
+cryptography>=41.0.0
+
+# Captura de eventos de teclado para o keylogger simulado
+pynput>=1.7.6
